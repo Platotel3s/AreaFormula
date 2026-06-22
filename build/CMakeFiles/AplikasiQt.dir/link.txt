@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/AplikasiQt.dir/link.d CMakeFiles/AplikasiQt.dir/AplikasiQt_autogen/mocs_compilation.cpp.o CMakeFiles/AplikasiQt.dir/main.cpp.o CMakeFiles/AplikasiQt.dir/mainwindow.cpp.o -o AplikasiQt  /usr/lib64/libQt6Widgets.so.6.11.1 /usr/lib64/libQt6Gui.so.6.11.1 /usr/lib64/libGLX.so /usr/lib64/libOpenGL.so /usr/lib64/libQt6Core.so.6.11.1

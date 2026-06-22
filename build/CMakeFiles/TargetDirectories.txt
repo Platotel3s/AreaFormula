@@ -1,0 +1,5 @@
+/home/platoteles/Documents/praktek/cpp/rumus/build/CMakeFiles/AplikasiQt.dir
+/home/platoteles/Documents/praktek/cpp/rumus/build/CMakeFiles/edit_cache.dir
+/home/platoteles/Documents/praktek/cpp/rumus/build/CMakeFiles/rebuild_cache.dir
+/home/platoteles/Documents/praktek/cpp/rumus/build/CMakeFiles/AplikasiQt_autogen_timestamp_deps.dir
+/home/platoteles/Documents/praktek/cpp/rumus/build/CMakeFiles/AplikasiQt_autogen.dir
